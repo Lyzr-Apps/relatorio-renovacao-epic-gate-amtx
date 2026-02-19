@@ -1,0 +1,93 @@
+{
+  "agent_name": "Extrator de Dados da Apolice",
+  "agent_id": "69973aaa6193c0774e0bbbf0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ExtratorResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "dados_cadastrais": {
+            "type": "object",
+            "properties": {
+              "nome_segurado": { "type": "string" },
+              "cpf_cnpj": { "type": "string" },
+              "endereco": { "type": "string" },
+              "contato": { "type": "string" },
+              "corretor": { "type": "string" }
+            },
+            "required": ["nome_segurado", "cpf_cnpj", "endereco", "contato", "corretor"],
+            "additionalProperties": false
+          },
+          "vigencia": {
+            "type": "object",
+            "properties": {
+              "data_inicio": { "type": "string" },
+              "data_termino": { "type": "string" },
+              "numero_apolice": { "type": "string" },
+              "numero_proposta": { "type": "string" }
+            },
+            "required": ["data_inicio", "data_termino", "numero_apolice", "numero_proposta"],
+            "additionalProperties": false
+          },
+          "seguradora": {
+            "type": "object",
+            "properties": {
+              "nome": { "type": "string" },
+              "cnpj": { "type": "string" },
+              "susep": { "type": "string" }
+            },
+            "required": ["nome", "cnpj", "susep"],
+            "additionalProperties": false
+          },
+          "coberturas": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "nome": { "type": "string" },
+                "valor_cobertura": { "type": "string" },
+                "premio": { "type": "string" },
+                "lmi": { "type": "string" }
+              },
+              "required": ["nome", "valor_cobertura", "premio", "lmi"],
+              "additionalProperties": false
+            }
+          },
+          "franquias": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "cobertura": { "type": "string" },
+                "valor": { "type": "string" },
+                "tipo": { "type": "string" }
+              },
+              "required": ["cobertura", "valor", "tipo"],
+              "additionalProperties": false
+            }
+          },
+          "condicoes_restricoes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "tipo": { "type": "string" },
+                "descricao": { "type": "string" }
+              },
+              "required": ["tipo", "descricao"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["dados_cadastrais", "vigencia", "seguradora", "coberturas", "franquias", "condicoes_restricoes"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

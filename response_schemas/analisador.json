@@ -1,0 +1,51 @@
+{
+  "agent_name": "Analisador de Sinistralidade",
+  "agent_id": "69973aaac8351b184823d826",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AnalisadorResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "sinistros": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "data": { "type": "string" },
+                "tipo": { "type": "string" },
+                "descricao": { "type": "string" },
+                "valor_reclamado": { "type": "string" },
+                "valor_indenizado": { "type": "string" },
+                "status": { "type": "string" }
+              },
+              "required": ["data", "tipo", "descricao", "valor_reclamado", "valor_indenizado", "status"],
+              "additionalProperties": false
+            }
+          },
+          "resumo": {
+            "type": "object",
+            "properties": {
+              "total_sinistros": { "type": "string" },
+              "total_reclamado": { "type": "string" },
+              "total_indenizado": { "type": "string" },
+              "taxa_sinistralidade": { "type": "string" },
+              "frequencia": { "type": "string" }
+            },
+            "required": ["total_sinistros", "total_reclamado", "total_indenizado", "taxa_sinistralidade", "frequencia"],
+            "additionalProperties": false
+          },
+          "analise_impacto": { "type": "string" },
+          "tendencias": { "type": "string" }
+        },
+        "required": ["sinistros", "resumo", "analise_impacto", "tendencias"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

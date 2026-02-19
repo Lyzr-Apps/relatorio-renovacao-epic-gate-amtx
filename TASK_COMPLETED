@@ -1,0 +1,18 @@
+UI generation complete for Renovacao Inteligente de Apolices.
+
+Files modified:
+- app/globals.css - Heritage Premium theme with warm cream/amber/brown palette
+- app/layout.tsx - Updated metadata title and description to Portuguese
+- app/page.tsx - Complete Insurance Policy Renewal Assistant UI
+
+Features:
+1. Dashboard with stats cards, search, filter, and analysis cards grid
+2. Nova Analise with drag-and-drop PDF upload to RAG knowledge base and manager agent call
+3. Revisao with collapsible sections, inline editing, and PDF report generation
+4. Historico with full table, actions, and refazer functionality
+5. Sidebar navigation with collapsible toggle
+6. Sample data toggle for demo purposes
+7. Agent activity monitoring via useLyzrAgentEvents + AgentActivityPanel
+8. localStorage persistence for analyses
+9. Full error handling with inline messages (no toasts or alerts)
+10. All text in Portuguese (pt-BR)

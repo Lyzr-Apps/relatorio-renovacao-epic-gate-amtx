@@ -1,0 +1,152 @@
+{
+  "agent_name": "Coordenador de Renovacao",
+  "agent_id": "69973ad56193c0774e0bbbf4",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "CoordenadorResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "situacao_atual": {
+            "type": "object",
+            "properties": {
+              "resumo": { "type": "string" },
+              "dados_cadastrais": {
+                "type": "object",
+                "properties": {
+                  "nome_segurado": { "type": "string" },
+                  "cpf_cnpj": { "type": "string" },
+                  "endereco": { "type": "string" },
+                  "contato": { "type": "string" },
+                  "corretor": { "type": "string" }
+                },
+                "required": ["nome_segurado", "cpf_cnpj", "endereco", "contato", "corretor"],
+                "additionalProperties": false
+              },
+              "vigencia": {
+                "type": "object",
+                "properties": {
+                  "data_inicio": { "type": "string" },
+                  "data_termino": { "type": "string" },
+                  "numero_apolice": { "type": "string" },
+                  "seguradora": { "type": "string" }
+                },
+                "required": ["data_inicio", "data_termino", "numero_apolice", "seguradora"],
+                "additionalProperties": false
+              },
+              "coberturas": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "nome": { "type": "string" },
+                    "valor_cobertura": { "type": "string" },
+                    "premio": { "type": "string" },
+                    "franquia": { "type": "string" }
+                  },
+                  "required": ["nome", "valor_cobertura", "premio", "franquia"],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": ["resumo", "dados_cadastrais", "vigencia", "coberturas"],
+            "additionalProperties": false
+          },
+          "sinistralidade": {
+            "type": "object",
+            "properties": {
+              "resumo": { "type": "string" },
+              "sinistros": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "data": { "type": "string" },
+                    "tipo": { "type": "string" },
+                    "descricao": { "type": "string" },
+                    "valor": { "type": "string" },
+                    "status": { "type": "string" }
+                  },
+                  "required": ["data", "tipo", "descricao", "valor", "status"],
+                  "additionalProperties": false
+                }
+              },
+              "taxa_sinistralidade": { "type": "string" },
+              "impacto": { "type": "string" }
+            },
+            "required": ["resumo", "sinistros", "taxa_sinistralidade", "impacto"],
+            "additionalProperties": false
+          },
+          "proposta_1": {
+            "type": "object",
+            "properties": {
+              "titulo": { "type": "string" },
+              "descricao": { "type": "string" },
+              "coberturas_propostas": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "nome": { "type": "string" },
+                    "valor_atual": { "type": "string" },
+                    "valor_proposto": { "type": "string" },
+                    "justificativa": { "type": "string" }
+                  },
+                  "required": ["nome", "valor_atual", "valor_proposto", "justificativa"],
+                  "additionalProperties": false
+                }
+              },
+              "justificativa_tecnica": { "type": "string" }
+            },
+            "required": ["titulo", "descricao", "coberturas_propostas", "justificativa_tecnica"],
+            "additionalProperties": false
+          },
+          "proposta_2": {
+            "type": "object",
+            "properties": {
+              "titulo": { "type": "string" },
+              "descricao": { "type": "string" },
+              "coberturas_propostas": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "nome": { "type": "string" },
+                    "valor_atual": { "type": "string" },
+                    "valor_proposto": { "type": "string" },
+                    "justificativa": { "type": "string" }
+                  },
+                  "required": ["nome", "valor_atual", "valor_proposto", "justificativa"],
+                  "additionalProperties": false
+                }
+              },
+              "justificativa_tecnica": { "type": "string" }
+            },
+            "required": ["titulo", "descricao", "coberturas_propostas", "justificativa_tecnica"],
+            "additionalProperties": false
+          },
+          "recomendacoes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "titulo": { "type": "string" },
+                "descricao": { "type": "string" },
+                "prioridade": { "type": "string" }
+              },
+              "required": ["titulo", "descricao", "prioridade"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["situacao_atual", "sinistralidade", "proposta_1", "proposta_2", "recomendacoes"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

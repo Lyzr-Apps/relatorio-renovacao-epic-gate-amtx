@@ -1,0 +1,26 @@
+{
+  "agent_name": "Gerador de Relat\u00f3rio PDF",
+  "agent_id": "69973ad5af750e230a902900",
+  "description": "Recebe a an\u00e1lise aprovada pelo corretor e gera o relat\u00f3rio profissional em PDF com layout estruturado contendo situa\u00e7\u00e3o atual, comparativos, propostas e recomenda\u00e7\u00f5es",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "titulo": "string",
+    "mensagem": "string",
+    "status": "string"
+  },
+  "example_response": {
+    "titulo": "sample string",
+    "mensagem": "sample string",
+    "status": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

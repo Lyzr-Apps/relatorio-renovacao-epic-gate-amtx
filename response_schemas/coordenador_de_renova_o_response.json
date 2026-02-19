@@ -1,0 +1,154 @@
+{
+  "agent_name": "Coordenador de Renova\u00e7\u00e3o",
+  "agent_id": "69973ad56193c0774e0bbbf4",
+  "description": "Coordena a extra\u00e7\u00e3o de dados e an\u00e1lise de sinistralidade, agrega resultados e gera an\u00e1lise completa com duas propostas de melhoria de coberturas e recomenda\u00e7\u00f5es t\u00e9cnicas",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "situacao_atual": {
+      "resumo": "string",
+      "dados_cadastrais": {
+        "nome_segurado": "string",
+        "cpf_cnpj": "string",
+        "endereco": "string",
+        "contato": "string",
+        "corretor": "string"
+      },
+      "vigencia": {
+        "data_inicio": "string",
+        "data_termino": "string",
+        "numero_apolice": "string",
+        "seguradora": "string"
+      },
+      "coberturas": [
+        {
+          "nome": "string",
+          "valor_cobertura": "string",
+          "premio": "string",
+          "franquia": "string"
+        }
+      ]
+    },
+    "sinistralidade": {
+      "resumo": "string",
+      "sinistros": [
+        {
+          "data": "string",
+          "tipo": "string",
+          "descricao": "string",
+          "valor": "string",
+          "status": "string"
+        }
+      ],
+      "taxa_sinistralidade": "string",
+      "impacto": "string"
+    },
+    "proposta_1": {
+      "titulo": "string",
+      "descricao": "string",
+      "coberturas_propostas": [
+        {
+          "nome": "string",
+          "valor_atual": "string",
+          "valor_proposto": "string",
+          "justificativa": "string"
+        }
+      ],
+      "justificativa_tecnica": "string"
+    },
+    "proposta_2": {
+      "titulo": "string",
+      "descricao": "string",
+      "coberturas_propostas": [
+        {
+          "nome": "string",
+          "valor_atual": "string",
+          "valor_proposto": "string",
+          "justificativa": "string"
+        }
+      ],
+      "justificativa_tecnica": "string"
+    },
+    "recomendacoes": [
+      {
+        "titulo": "string",
+        "descricao": "string",
+        "prioridade": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "situacao_atual": {
+      "resumo": "sample string",
+      "dados_cadastrais": {
+        "nome_segurado": "sample string",
+        "cpf_cnpj": "sample string",
+        "endereco": "sample string",
+        "contato": "sample string",
+        "corretor": "sample string"
+      },
+      "vigencia": {
+        "data_inicio": "sample string",
+        "data_termino": "sample string",
+        "numero_apolice": "sample string",
+        "seguradora": "sample string"
+      },
+      "coberturas": [
+        {
+          "nome": "sample string",
+          "valor_cobertura": "sample string",
+          "premio": "sample string",
+          "franquia": "sample string"
+        }
+      ]
+    },
+    "sinistralidade": {
+      "resumo": "sample string",
+      "sinistros": [
+        {
+          "data": "sample string",
+          "tipo": "sample string",
+          "descricao": "sample string",
+          "valor": "sample string",
+          "status": "sample string"
+        }
+      ],
+      "taxa_sinistralidade": "sample string",
+      "impacto": "sample string"
+    },
+    "proposta_1": {
+      "titulo": "sample string",
+      "descricao": "sample string",
+      "coberturas_propostas": [
+        {
+          "nome": "sample string",
+          "valor_atual": "sample string",
+          "valor_proposto": "sample string",
+          "justificativa": "sample string"
+        }
+      ],
+      "justificativa_tecnica": "sample string"
+    },
+    "proposta_2": {
+      "titulo": "sample string",
+      "descricao": "sample string",
+      "coberturas_propostas": [
+        {
+          "nome": "sample string",
+          "valor_atual": "sample string",
+          "valor_proposto": "sample string",
+          "justificativa": "sample string"
+        }
+      ],
+      "justificativa_tecnica": "sample string"
+    },
+    "recomendacoes": [
+      {
+        "titulo": "sample string",
+        "descricao": "sample string",
+        "prioridade": "sample string"
+      }
+    ]
+  }
+}

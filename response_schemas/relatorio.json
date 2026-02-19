@@ -1,0 +1,24 @@
+{
+  "agent_name": "Gerador de Relatorio PDF",
+  "agent_id": "69973ad5af750e230a902900",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "RelatorioResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "titulo": { "type": "string" },
+          "mensagem": { "type": "string" },
+          "status": { "type": "string" }
+        },
+        "required": ["titulo", "mensagem", "status"],
+        "additionalProperties": false
+      }
+    }
+  }
+}
